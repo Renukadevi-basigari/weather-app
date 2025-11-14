@@ -1,0 +1,67 @@
+body {
+    background: linear-gradient(to bottom, #87CEEB, #f0f8ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.weather-container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    width: 350px;
+}
+
+.input-group input {
+    border-radius: 50px 0 0 50px;
+}
+
+.input-group button {
+    border-radius: 0 50px 50px 0;
+}
+
+.card {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.weather-icon {
+    width: 70px;
+}
+
+.temp {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #FF4500;
+}
+
+.description {
+    font-size: 1.2rem;
+    text-transform: capitalize;
+    color: #555;
+}
+
+.extra-info {
+    font-size: 2rem;
+    color: #333;
+}
+
+.forecast-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.forecast-day {
+    background: rgba(255,255,255,0.9);
+    padding: 10px;
+    border-radius: 10px;
+    width: 60px;
+    text-align: center;
+}
